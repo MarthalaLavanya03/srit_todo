@@ -1,0 +1,131 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1509 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Database Management System) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Relational design, SQL, and transactions) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: organized data) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (A DBMS defines, stores, queries, and protects data while supporting controlled) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  concurrent access.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A relational database organizes information in tables made of rows and columns.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 588 Td (A schema describes structures and constraints; a query requests or changes data.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 562 Td (A primary key uniquely identifies each row. A foreign key represents a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (  relationship to another table.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (Constraints such as NOT NULL, UNIQUE, and CHECK help reject invalid data.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 492 Td (Good database design makes important rules explicit and avoids unnecessary) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (  duplicated facts.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1645 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Database Management System) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Relational design, SQL, and transactions) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Relational design and SQL) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (SELECT chooses columns; FROM identifies tables; WHERE filters rows; ORDER BY sorts) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  the result.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (JOIN combines related rows. An explicit join condition helps prevent accidental) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  Cartesian products.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (INSERT adds rows, UPDATE changes matching rows, and DELETE removes matching rows.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Aggregate functions include COUNT, SUM, AVG, MIN, and MAX. GROUP BY forms groups) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  for aggregates.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (Normalization reduces update anomalies by organizing facts and relationships) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  consistently.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (An index can speed up selected lookups, but it consumes storage and adds write-) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  maintenance cost.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1573 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Database Management System) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Relational design, SQL, and transactions) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Transactions and reliable changes) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (A transaction groups operations into a unit that should succeed or fail as a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  whole.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (ACID: atomicity, consistency, isolation, and durability describe important) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  transaction properties.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (COMMIT makes a transaction permanent; ROLLBACK abandons its uncommitted changes.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Isolation controls how concurrent transactions observe each other; exact) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  guarantees depend on the DBMS.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (Use parameterized queries instead of joining untrusted text into SQL strings.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (Backups and tested restore procedures are essential; replication alone is not a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (  backup.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1352 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Database Management System) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Relational design, SQL, and transactions) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked query and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Example: SELECT department, COUNT\(*\) FROM students GROUP BY department;) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 632 Td (This returns one row per department and counts the student rows in each group.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 606 Td (Why should a foreign key usually reference a primary or unique key?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 580 Td (How does an index help a query, and what is one cost of maintaining it?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 554 Td (What does rollback do if a multi-step transaction fails before commit?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 528 Td (Practice: design student and course tables, then represent enrollment with a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 510 Td (  separate relationship table.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000001903 00000 n 
+0000002029 00000 n 
+0000003726 00000 n 
+0000003852 00000 n 
+0000005477 00000 n 
+0000005605 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7010
+%%EOF

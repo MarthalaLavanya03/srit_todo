@@ -1,0 +1,135 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1559 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Computer Networks) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Layers, addressing, and data delivery) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: how networks communicate) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (A computer network connects devices so they can exchange data and share services.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 632 Td (Protocols define message formats, meaning, timing, and actions at each endpoint.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 606 Td (Encapsulation adds layer-specific information as data moves down a protocol stack.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 580 Td (A switch forwards frames within a local network using link-layer addresses; a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 562 Td (  router forwards packets between networks.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 536 Td (Bandwidth describes a link capacity; latency describes delay. They are related but) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (  not interchangeable.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 492 Td (The OSI model is a learning framework; real Internet protocols are commonly) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (  described using the TCP/IP model.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1660 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Computer Networks) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Layers, addressing, and data delivery) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Layers, names, and addresses) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Application protocols include HTTP for web resources, DNS for name resolution, and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  SMTP for mail transfer.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Transport protocols provide process-to-process communication. TCP is reliable and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  ordered; UDP has lower overhead.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (IP provides logical addressing and best-effort packet delivery across networks.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Ethernet and Wi-Fi carry frames over local links. A MAC address identifies a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  network interface on a link.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (DNS maps names such as example.org to resource records, commonly including IP) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  addresses.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (A port number helps a host deliver transport data to the appropriate application) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  service.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1646 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Computer Networks) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Layers, addressing, and data delivery) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Routing, reliability, and security) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Routers use forwarding information to choose a next hop toward a destination) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  network.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (TCP uses sequence numbers, acknowledgements, retransmission, and flow control to) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  support reliable streams.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Congestion control helps limit traffic sent into an overloaded network.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (TLS protects application data in transit using encryption and authentication when) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  configured correctly.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (A firewall applies traffic rules. It complements, rather than replaces, secure) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  application design.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (Troubleshoot from the bottom up: link, IP configuration, route, name resolution,) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  then application.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1567 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Computer Networks) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Layers, addressing, and data delivery) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked path and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Opening a website: resolve its domain, establish transport, negotiate TLS when) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  used, then send an HTTP request.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (The server response travels back through the network and the browser interprets) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  the returned content.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (What is the key difference between a router and a local Ethernet switch?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Why does DNS exist if devices can communicate using IP addresses?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (When is UDP a reasonable choice, and what reliability work may the application) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (  need to add?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (Practice: trace a failed website visit and list one test for each layer before) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (  blaming the browser.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000001953 00000 n 
+0000002079 00000 n 
+0000003791 00000 n 
+0000003917 00000 n 
+0000005615 00000 n 
+0000005743 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7363
+%%EOF

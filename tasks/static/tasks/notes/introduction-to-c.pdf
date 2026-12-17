@@ -1,0 +1,139 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1728 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Introduction to C) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A friendly guide to procedural programming) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: the shape of a C program) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (C is a compiled, procedural language. A compiler translates source code into an) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  executable before it runs.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A minimal program includes #include <stdio.h>, int main\(void\), statements, and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  return 0.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Statements usually end with a semicolon. Braces group the body of a function or) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  control structure.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (printf displays formatted output; scanf can read formatted input when given valid) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  addresses.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (Compilation workflow: edit source -> compile -> read diagnostics -> run -> test) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 464 Td (  edge cases.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (Learning goals: trace execution, choose data types, write branches and loops, and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 420 Td (  split work into functions.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1638 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Introduction to C) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A friendly guide to procedural programming) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Types, expressions, and decisions) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Common types: char for a character-sized value, int for whole numbers, float and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  double for real values.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Use meaningful variable names and initialize values before reading them.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 588 Td (Arithmetic operators include +, -, *, /, and %. Integer division discards the) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (  fractional part.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Comparison operators ==, !=, <, <=, >, >= produce a true-or-false result; do not) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  confuse = with ==.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (if / else selects a path. switch is useful for a fixed set of integral or) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  character cases.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (A cast requests a conversion, but it does not make an unsafe or lossy conversion) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  harmless.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1658 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Introduction to C) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A friendly guide to procedural programming) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Loops, arrays, functions, and pointers) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (for is useful when the iteration count is known; while repeats while a condition) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  remains true.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Check loop boundaries carefully. For an array of length n, valid indexes are 0) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  through n - 1.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (An array stores same-typed elements contiguously. A C string is a char array) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  ending in the null character.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (A function has a return type, name, parameters, and body. A prototype lets callers) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  know its signature.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (A pointer stores an address. & obtains an object address; * dereferences a valid) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 464 Td (  pointer.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (Never dereference an uninitialized, null, expired, or otherwise invalid pointer.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1640 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Introduction to C) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A friendly guide to procedural programming) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked trace and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Trace: int total = 0; for \(int i = 1; i <= 4; i++\) total += i; leaves total equal) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  to 10.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (The loop visits i values 1, 2, 3, and 4. This is a useful way to spot off-by-one) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  errors.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (What does a function prototype communicate? Why does an array loop usually use i <) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  length?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (What is the difference between a pointer value and the object it points to?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (Practice: write a function that returns the larger of two integers, then test) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  equal and negative inputs.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (Remember: compile with warnings enabled, read the first diagnostic, and test the) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  smallest and largest cases.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000002122 00000 n 
+0000002248 00000 n 
+0000003938 00000 n 
+0000004064 00000 n 
+0000005774 00000 n 
+0000005902 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7595
+%%EOF

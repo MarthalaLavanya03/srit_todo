@@ -1,0 +1,133 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1638 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Python Programming) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Core syntax, data structures, and problem solving) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: readable programs) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Python is a high-level language. Indentation defines blocks, so keep indentation) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  consistent.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Use print\(\) for output and input\(\) for text input. Convert input explicitly when) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  numbers are required.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Names refer to objects. Assigning a name does not necessarily copy a mutable) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  object.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (Basic types include int, float, str, and bool. Use type\(\) to inspect a value while) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  learning.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (Expressions combine values and operators. Parentheses make intended order clear.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (Errors are feedback: read the exception type and traceback location before) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  changing code.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1567 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Python Programming) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Core syntax, data structures, and problem solving) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Collections and control flow) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (A list is ordered and mutable; a tuple is ordered and immutable; a set stores) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  unique values.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A dictionary maps keys to values. Use get\(\) when a missing key should have a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  default.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Strings are immutable sequences. Slicing uses start:stop:step, with stop excluded.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (if / elif / else handles branches. for iterates over items; while repeats while a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  condition is true.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (range\(stop\) generates integers from zero up to, but not including, stop.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (Comprehensions build collections concisely; prefer a regular loop when it improves) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (  clarity.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1574 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Python Programming) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Core syntax, data structures, and problem solving) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Functions, modules, and exceptions) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Define a function with def. Parameters name inputs; return sends a result to the) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  caller.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Default arguments are evaluated once when the function is defined; avoid mutable) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  defaults.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (A module is a Python file that can be imported. Keep reusable logic separate from) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  script entry points.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (Use if __name__ == "__main__": to separate direct execution from importing.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (try / except handles specific expected exceptions. Avoid catching every exception) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  without a reason.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (A docstring can explain a function purpose, parameters, and return value.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1428 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Python Programming) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Core syntax, data structures, and problem solving) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked example and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Example: squares = [n * n for n in range\(1, 5\)] creates [1, 4, 9, 16].) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 632 Td (The loop variable n takes 1, 2, 3, and 4; the expression is evaluated once for) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (  each value.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 588 Td (When would a set be better than a list? What does a dictionary key identify?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 562 Td (Why is a mutable default parameter a common source of surprising behavior?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 536 Td (Practice: write a function that counts word frequencies, then test repeated and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (  differently-cased words.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 492 Td (Remember to test empty input, one item, and ordinary multi-item input.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000002032 00000 n 
+0000002158 00000 n 
+0000003777 00000 n 
+0000003903 00000 n 
+0000005529 00000 n 
+0000005657 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7138
+%%EOF

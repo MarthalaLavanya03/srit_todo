@@ -1,0 +1,135 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1562 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Machine Learning) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Learning patterns from data with care) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: the learning loop) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Machine learning uses data and an objective to fit a model that can make) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  predictions or decisions.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A feature is an input variable; a label is a target value in supervised learning.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 588 Td (Training adjusts model parameters. Inference uses the fitted model to make) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (  predictions on new inputs.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Separate training, validation, and test data to reduce leakage and estimate) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  generalization.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (A model that memorizes training examples but performs poorly on new data is) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  overfit.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (A baseline provides a simple reference point before trying more complex models.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1660 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Machine Learning) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Learning patterns from data with care) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Main learning settings) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Supervised learning uses labeled examples for tasks such as classification and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  regression.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Classification predicts categories; regression predicts numerical values.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 588 Td (Unsupervised learning looks for structure in unlabeled data, for example clusters) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (  or lower-dimensional representations.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Reinforcement learning studies an agent that learns through actions, rewards, and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  interaction with an environment.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (A loss function measures prediction error during training; the choice should fit) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  the task.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (Data quality, representative sampling, and feature construction often matter as) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  much as the algorithm.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1621 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Machine Learning) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Learning patterns from data with care) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Evaluation and practical pitfalls) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Accuracy is the share of correct predictions; it can mislead when classes are) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  imbalanced.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Precision measures how many predicted positives are correct; recall measures how) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  many actual positives are found.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (A confusion matrix summarizes true and false positives and negatives for a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  classifier.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (Cross-validation estimates performance across multiple splits when data is) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  limited.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (Data leakage occurs when training uses information unavailable at prediction time.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (Monitor drift and changing outcomes after deployment; model quality is not) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  permanent.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1474 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Machine Learning) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Learning patterns from data with care) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked evaluation and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Suppose a rare condition affects 1 in 100 people. Predicting "no condition" always) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  gives 99% accuracy.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (That baseline has zero recall for the condition, showing why metric choice depends) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  on the task.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (What is the difference between a feature and a label?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (Why should the test set not be repeatedly used to tune model choices?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (When might recall matter more than precision, and what trade-off may follow?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 492 Td (Practice: choose suitable metrics for spam filtering and for screening a rare,) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (  serious condition.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000001956 00000 n 
+0000002082 00000 n 
+0000003794 00000 n 
+0000003920 00000 n 
+0000005593 00000 n 
+0000005721 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7248
+%%EOF

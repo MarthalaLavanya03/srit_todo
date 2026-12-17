@@ -1,0 +1,137 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1729 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Artificial Intelligence) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Agents, search, and knowledge-based reasoning) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: intelligent agents) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Artificial intelligence studies systems that perceive situations and choose) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  actions to achieve goals.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (An agent receives percepts through sensors and affects its environment through) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  actions.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (A rational agent selects actions expected to perform well according to a stated) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  performance measure.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (A task environment can be described by performance measure, environment,) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  actuators, and sensors \(PEAS\).) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (Environments vary in observability, determinism, dynamics, and whether actions) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 464 Td (  occur singly or in sequence.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (Clear goals and evaluation criteria are essential before selecting an AI) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 420 Td (  technique.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1704 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Artificial Intelligence) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Agents, search, and knowledge-based reasoning) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Search and problem solving) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (A search problem defines an initial state, actions, a transition model, a goal) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  test, and path cost.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Breadth-first search expands shallow states first; it is complete and finds) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  shortest paths for equal step costs.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Depth-first search uses less frontier memory but can miss a shallow solution or) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  follow an infinite path.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (Uniform-cost search expands the least-cost path so far; it is suitable for varying) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  non-negative costs.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (A* uses f\(n\) = g\(n\) + h\(n\), where g is cost so far and h estimates remaining cost.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (A useful heuristic is informed by the problem and should be checked for the) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (  properties a guarantee requires.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1718 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Artificial Intelligence) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Agents, search, and knowledge-based reasoning) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Knowledge, uncertainty, and responsible use) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Knowledge-based systems represent facts and rules, then infer conclusions from) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  them.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Propositional logic represents statements; first-order logic also represents) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  objects and relations.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Probabilities help represent uncertainty. A model estimate should not be mistaken) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  for certainty.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (Learning systems can reflect biases and gaps in their training data; evaluate) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  performance across groups.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (Privacy, transparency, safety, and human oversight matter when AI affects real) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 464 Td (  people.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (For a decision task, compare an AI system with a simple baseline and review) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 420 Td (  failure cases.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1400 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Artificial Intelligence) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (Agents, search, and knowledge-based reasoning) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked search and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (In route finding, states can be locations, actions can be roads, and path cost can) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  be travel distance.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A heuristic might be straight-line distance to the destination; it estimates) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  rather than measures route cost.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (How do sensors and actuators differ in an agent?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (When would breadth-first search be preferable to depth-first search?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (What do g\(n\) and h\(n\) contribute to A* search?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 492 Td (Practice: define PEAS for a campus delivery robot and note one safety constraint.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000002123 00000 n 
+0000002249 00000 n 
+0000004005 00000 n 
+0000004131 00000 n 
+0000005901 00000 n 
+0000006029 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7482
+%%EOF

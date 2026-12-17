@@ -1,0 +1,134 @@
+%PDF-1.4
+%StudySpace
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1576 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Automata Theory) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A first look at languages and computation) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Start here: machines and languages) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (An alphabet is a finite set of symbols. A string is a finite sequence of symbols) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  from that alphabet.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A language is a set of strings. Formal languages let us reason precisely about) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  computation.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (A finite automaton has states, transitions, a start state, and accepting states.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (A deterministic finite automaton \(DFA\) has exactly one transition for each state) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (  and input symbol.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (A nondeterministic finite automaton \(NFA\) may have multiple possible transitions) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (  for a symbol.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (DFA and NFA recognize the same class of languages: the regular languages.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1659 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Automata Theory) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A first look at languages and computation) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Regular expressions and automata) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (Regular expressions describe regular languages using union, concatenation, and) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  Kleene star.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (The expression a* means zero or more repetitions of a; it includes the empty) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  string.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (A transition function describes the next state for a current state and input) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 552 Td (  symbol.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 526 Td (An automaton accepts a string when processing all symbols ends in an accepting) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 508 Td (  state.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 482 Td (Subset construction converts an NFA into a DFA whose states represent sets of NFA) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 464 Td (  states.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 438 Td (Automata can model token patterns, simple protocols, and other systems with finite) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 420 Td (  memory.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1583 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Automata Theory) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A first look at languages and computation) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Grammars and limits of finite memory) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (A context-free grammar has variables, terminals, production rules, and a start) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  variable.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (A derivation applies production rules to generate strings; a parse tree shows the) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  derivation structure.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (A pushdown automaton adds a stack and can recognize context-free languages.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (The language of balanced parentheses is not regular, but it is context-free.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (A Turing machine is a more general abstract model with a read/write tape and a) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 500 Td (  control state.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 474 Td (The pumping lemma can prove some languages are not regular; it is not a general) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 456 Td (  method for proving regularity.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1414 >>
+stream
+q 0.39 0.30 0.82 rg 0 760 612 32 re f Q
+BT /F1 10 Tf 1 1 1 rg 48 771 Td (Automata Theory) Tj ET
+BT /F1 9 Tf 0.43 0.38 0.70 rg 48 730 Td (A first look at languages and computation) Tj ET
+BT /F1 17 Tf 0.15 0.14 0.23 rg 48 698 Td (Worked trace and quick review) Tj ET
+q 0.88 0.86 0.93 RG 48 685 m 564 685 l S Q
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 658 Td (For a DFA that accepts binary strings ending in 1, track whether the latest symbol) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 640 Td (  read is 1.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 614 Td (Reading 0 moves to the not-ending-in-1 state; reading 1 moves to the accepting) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 596 Td (  state.) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 570 Td (Does a DFA have a stack? What extra memory does a pushdown automaton provide?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 544 Td (What does Kleene star mean, and why is the empty string included in a*?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 518 Td (Why can a finite automaton not count an unbounded number of opening parentheses?) Tj ET
+BT /F1 11 Tf 0.18 0.18 0.25 rg 52 492 Td (Practice: draw a DFA over {0,1} that accepts strings containing at least one 0.) Tj ET
+q 0.88 0.86 0.93 RG 48 48 m 564 48 l S Q
+BT /F1 9 Tf 0.48 0.47 0.55 rg 48 30 Td (StudySpace | Original study notes - review and verify with your course materials.) Tj ET
+BT /F1 9 Tf 0.48 0.47 0.55 rg 550 30 Td (4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000146 00000 n 
+0000000216 00000 n 
+0000000342 00000 n 
+0000001970 00000 n 
+0000002096 00000 n 
+0000003807 00000 n 
+0000003933 00000 n 
+0000005568 00000 n 
+0000005696 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+7163
+%%EOF
